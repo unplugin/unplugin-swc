@@ -63,7 +63,7 @@
     "esbuild": "0.28.2",
     "eslint": "^10.16.0",
     "path-exists": "^5.0.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "rollup": "^4.63.1",
     "tsup": "9.0.0",
     "typescript": "6.0.3",
