@@ -3,7 +3,7 @@ shellEmulator: true
 trustPolicy: no-downgrade
 
 overrides:
-  chokidar: ^6.0.0
+  chokidar: ^6.0.1
 
 allowBuilds:
   '@swc/core': true
