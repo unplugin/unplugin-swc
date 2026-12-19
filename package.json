@@ -64,7 +64,7 @@
     "eslint": "^10.17.0",
     "path-exists": "^5.0.0",
     "prettier": "3.10.3",
-    "rollup": "^4.63.1",
+    "rollup": "^5.1.0",
     "tsup": "9.0.0",
     "typescript": "6.0.3",
     "vite": "^8.2.2",
